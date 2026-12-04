@@ -1,8 +1,8 @@
-# Snapet 개인정보 처리방침
+# Peekshot 개인정보 처리방침
 
 시행일: 2026년 12월 4일
 
-Snapet(이하 "앱")은 이용자의 개인정보를 수집하지 않습니다. 앱은 계정 가입이 없고, 서버와 통신하지 않으며, 모든 기능이 이용자의 기기 안에서만 동작합니다.
+Peekshot(이하 "앱")은 이용자의 개인정보를 수집하지 않습니다. 앱은 계정 가입이 없고, 서버와 통신하지 않으며, 모든 기능이 이용자의 기기 안에서만 동작합니다.
 
 ## 1. 수집하는 개인정보
 
@@ -15,9 +15,9 @@ Snapet(이하 "앱")은 이용자의 개인정보를 수집하지 않습니다. 
 | 권한 | 사용 목적 |
 |---|---|
 | 카메라 | 화면에 비친 강아지·고양이의 얼굴을 기기 안에서 실시간으로 인식해 자동으로 촬영합니다. 카메라 화면은 인식에만 쓰이고 저장되거나 외부로 전송되지 않습니다. |
-| 사진 | 촬영한 사진을 사진 앱의 "Snapet" 앨범에 저장하고, 가장 최근에 찍은 사진을 앱 화면에 작게 보여줍니다. |
+| 사진 | 촬영한 사진을 사진 앱의 "Peekshot" 앨범에 저장하고, 가장 최근에 찍은 사진을 앱 화면에 작게 보여줍니다. |
 
-권한은 iPhone의 설정 > 앱 > Snapet에서 언제든지 끌 수 있습니다. 권한을 끄면 해당 기능을 쓸 수 없습니다.
+권한은 iPhone의 설정 > 앱 > Peekshot에서 언제든지 끌 수 있습니다. 권한을 끄면 해당 기능을 쓸 수 없습니다.
 
 ## 3. 기기에 저장되는 정보
 
@@ -51,11 +51,11 @@ Snapet(이하 "앱")은 이용자의 개인정보를 수집하지 않습니다. 
 
 ---
 
-# Snapet Privacy Policy
+# Peekshot Privacy Policy
 
 Effective date: December 4, 2026
 
-Snapet ("the app") does not collect personal information. The app has no accounts, does not communicate with any server, and all features run entirely on your device.
+Peekshot ("the app") does not collect personal information. The app has no accounts, does not communicate with any server, and all features run entirely on your device.
 
 ## 1. Information we collect
 
@@ -68,9 +68,9 @@ The app uses the following permissions only to provide its features.
 | Permission | Purpose |
 |---|---|
 | Camera | Detects your dog's or cat's face in real time on your device and takes photos automatically. The camera feed is used only for detection and is never stored or sent anywhere. |
-| Photos | Saves the photos you take to a "Snapet" album in the Photos app and shows a small preview of your most recent shot in the app. |
+| Photos | Saves the photos you take to a "Peekshot" album in the Photos app and shows a small preview of your most recent shot in the app. |
 
-You can turn these permissions off at any time in Settings > Apps > Snapet on your iPhone. Features that depend on a permission will not work while it is off.
+You can turn these permissions off at any time in Settings > Apps > Peekshot on your iPhone. Features that depend on a permission will not work while it is off.
 
 ## 3. Information stored on your device
 
